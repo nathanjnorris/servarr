@@ -14,7 +14,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "external_plugins/terraform",
-        "sha": "73c8cf3ea7e296057b467990f2f5d61b4c922260"
+        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
       }
     },
     {
@@ -24,7 +24,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/commit-commands",
-        "sha": "73c8cf3ea7e296057b467990f2f5d61b4c922260"
+        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
       }
     },
     {
@@ -34,7 +34,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/pr-review-toolkit",
-        "sha": "73c8cf3ea7e296057b467990f2f5d61b4c922260"
+        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
       }
     },
     {
@@ -44,7 +44,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/claude-md-management",
-        "sha": "73c8cf3ea7e296057b467990f2f5d61b4c922260"
+        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
       }
     },
     {
