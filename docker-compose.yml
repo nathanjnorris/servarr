@@ -252,7 +252,7 @@ services:
     restart: always
 
   wizarr:
-    image: ghcr.io/wizarrrr/wizarr:v2026.10.1
+    image: ghcr.io/wizarrrr/wizarr:v2026.12.0
     container_name: wizarr
     init: true # reaps the defunct curl healthcheck process
     environment:
