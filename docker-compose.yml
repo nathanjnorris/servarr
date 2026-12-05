@@ -320,7 +320,7 @@ services:
     restart: always
 
   home-assistant:
-    image: ghcr.io/linuxserver/homeassistant:2026.11.3-ls268
+    image: ghcr.io/linuxserver/homeassistant:2026.12.0-ls270
     container_name: home-assistant
     network_mode: host
     environment:
