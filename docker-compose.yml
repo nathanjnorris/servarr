@@ -300,7 +300,7 @@ services:
 
   # Tailscale exit node via VPN on router
   tailscale-exit-node:
-    image: tailscale/tailscale:v1.104.7
+    image: tailscale/tailscale:v1.106.4
     container_name: tailscale-exit-node
     networks:
       macvlan0:
