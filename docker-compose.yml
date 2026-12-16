@@ -130,7 +130,7 @@ services:
     restart: always
 # Subtitles
   bazarr: 
-    image: ghcr.io/linuxserver/bazarr:v1.6.2-ls373
+    image: ghcr.io/linuxserver/bazarr:v1.6.3-ls377
     container_name: bazarr
     network_mode: service:gluetun
     depends_on:
@@ -147,7 +147,7 @@ services:
     restart: always
 
   4kbazarr: 
-    image: ghcr.io/linuxserver/bazarr:v1.6.2-ls373
+    image: ghcr.io/linuxserver/bazarr:v1.6.3-ls377
     container_name: 4kbazarr
     network_mode: service:gluetun
     depends_on:
