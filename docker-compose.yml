@@ -258,7 +258,8 @@ services:
     environment:
       - PUID=13010
       - PGID=13000
-      - DISABLE_BUILTIN_AUTH=false 
+      - DISABLE_BUILTIN_AUTH=false
+      - TRUST_PROXY_HEADERS=true
       - TZ=Australia/Brisbane
     volumes:
       - /home/nathan/servarr/config/wizarr-config:/data
