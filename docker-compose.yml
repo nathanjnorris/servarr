@@ -358,7 +358,7 @@ services:
     restart: always
 
   matter-server:
-    image: ghcr.io/matter-js/matterjs-server:1.6.1
+    image: ghcr.io/matter-js/matterjs-server:1.6.2
     container_name: matter-server
     network_mode: host
     security_opt:
