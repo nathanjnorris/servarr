@@ -14,7 +14,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "external_plugins/terraform",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "c9308d8f85c0dd11919e9c9620743e5246980241"
       }
     },
     {
@@ -24,7 +24,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/commit-commands",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "c9308d8f85c0dd11919e9c9620743e5246980241"
       }
     },
     {
@@ -34,7 +34,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/pr-review-toolkit",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "c9308d8f85c0dd11919e9c9620743e5246980241"
       }
     },
     {
@@ -44,7 +44,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/claude-md-management",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "c9308d8f85c0dd11919e9c9620743e5246980241"
       }
     },
     {
@@ -53,7 +53,7 @@
       "source": {
         "source": "github",
         "repo": "obra/superpowers",
-        "sha": "22f0b463e7a5e579904dd6211a520321035526f7"
+        "sha": "522986dabe61efd8bee711a6ffe30df679cf6195"
       }
     }
   ]
