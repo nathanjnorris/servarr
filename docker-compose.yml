@@ -401,7 +401,7 @@ services:
       restart: "always"
 # Web monitoring
   uptime-kuma:
-    image: louislam/uptime-kuma:2.5.13
+    image: louislam/uptime-kuma:2.5.14
     container_name: uptime-kuma
     volumes:
       - /home/nathan/uptime-kuma/data:/app/data
